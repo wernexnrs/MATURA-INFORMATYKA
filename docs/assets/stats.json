@@ -1,103 +1,8 @@
 {
- "generated_at": "2026-11-30T09:00:00Z",
+ "generated_at": "2026-12-01T03:00:00Z",
  "since": "2026-11-14",
- "errors": [],
- "daily": [
-  {
-   "day": "2026-11-14",
-   "count": 0
-  },
-  {
-   "day": "2026-11-15",
-   "count": 0
-  },
-  {
-   "day": "2026-11-16",
-   "count": 4
-  },
-  {
-   "day": "2026-11-17",
-   "count": 0
-  },
-  {
-   "day": "2026-11-18",
-   "count": 0
-  },
-  {
-   "day": "2026-11-19",
-   "count": 0
-  },
-  {
-   "day": "2026-11-20",
-   "count": 0
-  },
-  {
-   "day": "2026-11-21",
-   "count": 0
-  },
-  {
-   "day": "2026-11-22",
-   "count": 0
-  },
-  {
-   "day": "2026-11-23",
-   "count": 6
-  },
-  {
-   "day": "2026-11-24",
-   "count": 1
-  },
-  {
-   "day": "2026-11-25",
-   "count": 1
-  },
-  {
-   "day": "2026-11-26",
-   "count": 1
-  },
-  {
-   "day": "2026-11-27",
-   "count": 0
-  },
-  {
-   "day": "2026-11-28",
-   "count": 0
-  },
-  {
-   "day": "2026-11-29",
-   "count": 0
-  },
-  {
-   "day": "2026-11-30",
-   "count": 6
-  }
- ],
- "total": 19,
- "hourly": [
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  6,
-  0,
-  0,
-  0,
-  0,
-  1,
-  10,
-  0,
-  0,
-  1,
-  0,
-  0,
-  0,
-  1,
-  0,
-  0,
-  0
+ "errors": [
+  "daily: HTTP Error 404: Not Found"
  ],
  "pages": [
   {
@@ -156,12 +61,7 @@
   {
    "path": "/MATURA-INFORMATYKA",
    "title": "Matura z informatyki - algorytmy i arkusze w Pythonie",
-   "count": 5
-  },
-  {
-   "path": "/MATURA-INFORMATYKA/arkusze.html",
-   "title": "Rozwiązania arkuszy maturalnych | Matura z informatyki",
-   "count": 2
+   "count": 4
   },
   {
    "path": "/MATURA-INFORMATYKA/arkusze/2024-maj-f2015.html",
@@ -184,26 +84,12 @@
    "count": 1
   },
   {
-   "path": "/MATURA-INFORMATYKA/arkusze/2024-czerwiec.html",
-   "title": "Matura 2024 — czerwiec (termin dodatkowy), poziom rozszerzony (formuła 2023) | Matura z informatyki",
-   "count": 1
-  },
-  {
-   "path": "/MATURA-INFORMATYKA/funkcje.html",
-   "title": "Najważniejsze funkcje wbudowane Pythona | Matura z informatyki",
-   "count": 1
-  },
-  {
-   "path": "/MATURA-INFORMATYKA/algorytmy.html",
-   "title": "Algorytmy z wymagań CKE | Matura z informatyki",
-   "count": 1
-  },
-  {
-   "path": "/MATURA-INFORMATYKA/statystyki.html",
-   "title": "Statystyki | Matura z informatyki",
+   "path": "/MATURA-INFORMATYKA/arkusze.html",
+   "title": "Rozwiązania arkuszy maturalnych | Matura z informatyki",
    "count": 1
   }
  ],
+ "total": 18,
  "browsers": [
   {
    "name": "Chrome",
@@ -389,12 +275,6 @@
     "date": "2026-11-14T21:08:53Z",
     "author": "wernexnrs",
     "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA/commit/1465d5e4c44e5eff8504d5e6269fc1978c862dce"
-   },
-   {
-    "message": "Etykiety zgłoszeń jako plik i workflow, który je tworzy",
-    "date": "2026-11-14T21:00:24Z",
-    "author": "wernexnrs",
-    "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA/commit/9840f24b088f79902bc4fe6357acc301980cf52f"
    }
   ],
   "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA"
