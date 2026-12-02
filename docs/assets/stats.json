@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T03:00:00Z",
+ "generated_at": "2026-12-02T03:00:00Z",
  "since": "2026-11-14",
  "errors": [
   "daily: HTTP Error 404: Not Found"
@@ -61,7 +61,7 @@
   {
    "path": "/MATURA-INFORMATYKA",
    "title": "Matura z informatyki - algorytmy i arkusze w Pythonie",
-   "count": 4
+   "count": 3
   },
   {
    "path": "/MATURA-INFORMATYKA/arkusze/2024-maj-f2015.html",
@@ -269,12 +269,6 @@
     "date": "2026-11-16T11:53:10Z",
     "author": "wernexnrs",
     "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA/commit/7add1cd12e95e4b1001e0e00b3a14a5094ea2f42"
-   },
-   {
-    "message": "Baner podglądu strony przy udostępnianiu linku (og:image)",
-    "date": "2026-11-14T21:08:53Z",
-    "author": "wernexnrs",
-    "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA/commit/1465d5e4c44e5eff8504d5e6269fc1978c862dce"
    }
   ],
   "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA"
