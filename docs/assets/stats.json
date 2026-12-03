@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:00:00Z",
+ "generated_at": "2026-12-03T08:00:00Z",
  "since": "2026-11-14",
  "errors": [
   "daily: HTTP Error 404: Not Found"
@@ -8,11 +8,16 @@
   {
    "path": "/MATURA-INFORMATYKA",
    "title": "Matura z informatyki - algorytmy i arkusze w Pythonie",
-   "count": 7
+   "count": 8
   },
   {
    "path": "/MATURA-INFORMATYKA/arkusze.html",
    "title": "Rozwiązania arkuszy maturalnych | Matura z informatyki",
+   "count": 2
+  },
+  {
+   "path": "/MATURA-INFORMATYKA/algorytmy.html",
+   "title": "Algorytmy z wymagań CKE | Matura z informatyki",
    "count": 2
   },
   {
@@ -49,14 +54,20 @@
    "path": "/MATURA-INFORMATYKA/funkcje.html",
    "title": "Najważniejsze funkcje wbudowane Pythona | Matura z informatyki",
    "count": 1
+  }
+ ],
+ "events": [
+  {
+   "path": "jezyk/cpp",
+   "title": "Wybór języka: C++",
+   "count": 1
   },
   {
-   "path": "/MATURA-INFORMATYKA/algorytmy.html",
-   "title": "Algorytmy z wymagań CKE | Matura z informatyki",
+   "path": "jezyk/pseudo",
+   "title": "Wybór języka: Pseudokod",
    "count": 1
   }
  ],
- "events": [],
  "pages_week": [
   {
    "path": "/MATURA-INFORMATYKA",
@@ -87,14 +98,19 @@
    "path": "/MATURA-INFORMATYKA/arkusze.html",
    "title": "Rozwiązania arkuszy maturalnych | Matura z informatyki",
    "count": 1
+  },
+  {
+   "path": "/MATURA-INFORMATYKA/algorytmy.html",
+   "title": "Algorytmy z wymagań CKE | Matura z informatyki",
+   "count": 1
   }
  ],
- "total": 18,
+ "total": 20,
  "browsers": [
   {
    "name": "Chrome",
    "id": "Chrome",
-   "count": 13
+   "count": 17
   },
   {
    "name": "Firefox",
@@ -106,7 +122,7 @@
   {
    "name": "Windows",
    "id": "Windows",
-   "count": 11
+   "count": 15
   },
   {
    "name": "Linux",
@@ -123,14 +139,14 @@
   {
    "name": "Poland",
    "id": "PL",
-   "count": 19
+   "count": 23
   }
  ],
  "languages": [
   {
    "name": "Polish",
    "id": "pol",
-   "count": 17
+   "count": 21
   },
   {
    "name": "(unknown)",
@@ -152,7 +168,7 @@
   {
    "name": "",
    "id": "desktop",
-   "count": 17
+   "count": 21
   },
   {
    "name": "",
@@ -179,7 +195,7 @@
   {
    "name": "github.com/wernexnrs/MATURA-INFORMATYKA",
    "id": "github.com/wernexnrs/MATURA-INFORMATYKA",
-   "count": 2
+   "count": 3
   }
  ],
  "github": {
