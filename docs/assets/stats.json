@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:00:00Z",
+ "generated_at": "2026-12-05T08:00:00Z",
  "since": "2026-11-14",
  "errors": [],
  "daily": [
@@ -85,6 +85,10 @@
   },
   {
    "day": "2026-12-04",
+   "count": 0
+  },
+  {
+   "day": "2026-12-05",
    "count": 0
   }
  ],
@@ -383,12 +387,6 @@
     "date": "2026-11-16T12:32:23Z",
     "author": "wernexnrs",
     "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA/commit/be7ec654e0c847f4e9dfe3bd202f29807ecd4c99"
-   },
-   {
-    "message": "Statystyki: pobieranie co 6 godzin i po zmianach, tylko adresy tej strony",
-    "date": "2026-11-16T12:31:09Z",
-    "author": "wernexnrs",
-    "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA/commit/bfceb9fa2b035abd8c079dfe28da7ee561322a3f"
    }
   ],
   "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA"
