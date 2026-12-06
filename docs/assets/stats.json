@@ -1,8 +1,127 @@
 {
- "generated_at": "2026-12-05T21:00:00Z",
+ "generated_at": "2026-12-06T08:00:00Z",
  "since": "2026-11-14",
- "errors": [
-  "daily: HTTP Error 404: Not Found"
+ "errors": [],
+ "daily": [
+  {
+   "day": "2026-11-14",
+   "count": 0
+  },
+  {
+   "day": "2026-11-15",
+   "count": 0
+  },
+  {
+   "day": "2026-11-16",
+   "count": 4
+  },
+  {
+   "day": "2026-11-17",
+   "count": 0
+  },
+  {
+   "day": "2026-11-18",
+   "count": 0
+  },
+  {
+   "day": "2026-11-19",
+   "count": 0
+  },
+  {
+   "day": "2026-11-20",
+   "count": 0
+  },
+  {
+   "day": "2026-11-21",
+   "count": 0
+  },
+  {
+   "day": "2026-11-22",
+   "count": 0
+  },
+  {
+   "day": "2026-11-23",
+   "count": 6
+  },
+  {
+   "day": "2026-11-24",
+   "count": 1
+  },
+  {
+   "day": "2026-11-25",
+   "count": 1
+  },
+  {
+   "day": "2026-11-26",
+   "count": 1
+  },
+  {
+   "day": "2026-11-27",
+   "count": 0
+  },
+  {
+   "day": "2026-11-28",
+   "count": 0
+  },
+  {
+   "day": "2026-11-29",
+   "count": 0
+  },
+  {
+   "day": "2026-11-30",
+   "count": 6
+  },
+  {
+   "day": "2026-12-01",
+   "count": 0
+  },
+  {
+   "day": "2026-12-02",
+   "count": 4
+  },
+  {
+   "day": "2026-12-03",
+   "count": 0
+  },
+  {
+   "day": "2026-12-04",
+   "count": 0
+  },
+  {
+   "day": "2026-12-05",
+   "count": 4
+  },
+  {
+   "day": "2026-12-06",
+   "count": 0
+  }
+ ],
+ "total": 27,
+ "hourly": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  6,
+  0,
+  4,
+  0,
+  0,
+  1,
+  10,
+  4,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0
  ],
  "pages": [
   {
@@ -105,7 +224,6 @@
    "count": 1
   }
  ],
- "total": 23,
  "browsers": [
   {
    "name": "Chrome",
@@ -272,12 +390,6 @@
     "date": "2026-11-16T12:34:48Z",
     "author": "wernexnrs",
     "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA/commit/2d145f1736900792cf20654172f71509cfafff65"
-   },
-   {
-    "message": "Statystyki: suma łączna z odpowiedzi dziennej (bez zapytania zwracającego 404)",
-    "date": "2026-11-16T12:32:23Z",
-    "author": "wernexnrs",
-    "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA/commit/be7ec654e0c847f4e9dfe3bd202f29807ecd4c99"
    }
   ],
   "url": "https://github.com/wernexnrs/MATURA-INFORMATYKA"
