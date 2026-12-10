@@ -1,14 +1,154 @@
 {
- "generated_at": "2026-12-09T12:00:00Z",
+ "generated_at": "2026-12-10T04:00:00Z",
  "since": "2026-11-14",
- "errors": [
-  "daily: HTTP Error 404: Not Found"
+ "errors": [],
+ "daily": [
+  {
+   "day": "2026-11-14",
+   "count": 0
+  },
+  {
+   "day": "2026-11-15",
+   "count": 0
+  },
+  {
+   "day": "2026-11-16",
+   "count": 4
+  },
+  {
+   "day": "2026-11-17",
+   "count": 0
+  },
+  {
+   "day": "2026-11-18",
+   "count": 0
+  },
+  {
+   "day": "2026-11-19",
+   "count": 0
+  },
+  {
+   "day": "2026-11-20",
+   "count": 0
+  },
+  {
+   "day": "2026-11-21",
+   "count": 0
+  },
+  {
+   "day": "2026-11-22",
+   "count": 0
+  },
+  {
+   "day": "2026-11-23",
+   "count": 6
+  },
+  {
+   "day": "2026-11-24",
+   "count": 1
+  },
+  {
+   "day": "2026-11-25",
+   "count": 1
+  },
+  {
+   "day": "2026-11-26",
+   "count": 1
+  },
+  {
+   "day": "2026-11-27",
+   "count": 0
+  },
+  {
+   "day": "2026-11-28",
+   "count": 0
+  },
+  {
+   "day": "2026-11-29",
+   "count": 0
+  },
+  {
+   "day": "2026-11-30",
+   "count": 6
+  },
+  {
+   "day": "2026-12-01",
+   "count": 0
+  },
+  {
+   "day": "2026-12-02",
+   "count": 4
+  },
+  {
+   "day": "2026-12-03",
+   "count": 0
+  },
+  {
+   "day": "2026-12-04",
+   "count": 0
+  },
+  {
+   "day": "2026-12-05",
+   "count": 4
+  },
+  {
+   "day": "2026-12-06",
+   "count": 4
+  },
+  {
+   "day": "2026-12-07",
+   "count": 2
+  },
+  {
+   "day": "2026-12-08",
+   "count": 6
+  },
+  {
+   "day": "2026-12-09",
+   "count": 13
+  },
+  {
+   "day": "2026-12-10",
+   "count": 0
+  }
+ ],
+ "total": 52,
+ "hourly": [
+  0,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  6,
+  0,
+  6,
+  4,
+  0,
+  1,
+  10,
+  4,
+  0,
+  1,
+  0,
+  0,
+  16,
+  2,
+  0,
+  0,
+  0
  ],
  "pages": [
   {
    "path": "/MATURA-INFORMATYKA",
    "title": "Matura z informatyki - algorytmy i arkusze w Pythonie",
-   "count": 13
+   "count": 15
+  },
+  {
+   "path": "/MATURA-INFORMATYKA/algorytmy.html",
+   "title": "Algorytmy z wymagań CKE | Matura z informatyki",
+   "count": 6
   },
   {
    "path": "/MATURA-INFORMATYKA/arkusze.html",
@@ -16,29 +156,24 @@
    "count": 5
   },
   {
-   "path": "/MATURA-INFORMATYKA/algorytmy.html",
-   "title": "Algorytmy z wymagań CKE | Matura z informatyki",
-   "count": 5
-  },
-  {
    "path": "/MATURA-INFORMATYKA/arkusze/2023-maj.html",
    "title": "Matura 2023 — maj, poziom rozszerzony (formuła 2023) | Matura z informatyki",
-   "count": 2
+   "count": 3
   },
   {
    "path": "/MATURA-INFORMATYKA/funkcje.html",
    "title": "Najważniejsze funkcje wbudowane Pythona | Matura z informatyki",
-   "count": 2
+   "count": 3
   },
   {
    "path": "/MATURA-INFORMATYKA/statystyki.html",
    "title": "Statystyki | Matura z informatyki",
-   "count": 2
+   "count": 3
   },
   {
    "path": "/MATURA-INFORMATYKA/dodatkowe.html",
    "title": "Dodatkowe algorytmy | Matura z informatyki",
-   "count": 1
+   "count": 2
   },
   {
    "path": "/MATURA-INFORMATYKA/arkusze/2024-maj-f2015.html",
@@ -65,19 +200,34 @@
   {
    "path": "jezyk/cpp",
    "title": "Wybór języka: C++",
-   "count": 4
+   "count": 5
   },
   {
    "path": "jezyk/pseudo",
    "title": "Wybór języka: Pseudokod",
-   "count": 2
+   "count": 3
+  },
+  {
+   "path": "jezyk/python",
+   "title": "Wybór języka: Python",
+   "count": 1
+  },
+  {
+   "path": "jezyk/java",
+   "title": "Wybór języka: Java",
+   "count": 1
   }
  ],
  "pages_week": [
   {
    "path": "/MATURA-INFORMATYKA",
    "title": "Matura z informatyki - algorytmy i arkusze w Pythonie",
-   "count": 5
+   "count": 7
+  },
+  {
+   "path": "/MATURA-INFORMATYKA/algorytmy.html",
+   "title": "Algorytmy z wymagań CKE | Matura z informatyki",
+   "count": 4
   },
   {
    "path": "/MATURA-INFORMATYKA/arkusze.html",
@@ -85,32 +235,31 @@
    "count": 3
   },
   {
-   "path": "/MATURA-INFORMATYKA/algorytmy.html",
-   "title": "Algorytmy z wymagań CKE | Matura z informatyki",
-   "count": 3
-  },
-  {
    "path": "/MATURA-INFORMATYKA/dodatkowe.html",
    "title": "Dodatkowe algorytmy | Matura z informatyki",
-   "count": 1
+   "count": 2
   },
   {
    "path": "/MATURA-INFORMATYKA/arkusze/2023-maj.html",
    "title": "Matura 2023 — maj, poziom rozszerzony (formuła 2023) | Matura z informatyki",
-   "count": 1
+   "count": 2
   },
   {
    "path": "/MATURA-INFORMATYKA/funkcje.html",
    "title": "Najważniejsze funkcje wbudowane Pythona | Matura z informatyki",
+   "count": 2
+  },
+  {
+   "path": "/MATURA-INFORMATYKA/statystyki.html",
+   "title": "Statystyki | Matura z informatyki",
    "count": 1
   }
  ],
- "total": 34,
  "browsers": [
   {
    "name": "Chrome",
    "id": "Chrome",
-   "count": 27
+   "count": 38
   },
   {
    "name": "Firefox",
@@ -127,7 +276,7 @@
   {
    "name": "Windows",
    "id": "Windows",
-   "count": 19
+   "count": 30
   },
   {
    "name": "Linux",
@@ -149,14 +298,14 @@
   {
    "name": "Poland",
    "id": "PL",
-   "count": 41
+   "count": 52
   }
  ],
  "languages": [
   {
    "name": "Polish",
    "id": "pol",
-   "count": 33
+   "count": 43
   },
   {
    "name": "English",
@@ -167,6 +316,11 @@
    "name": "(unknown)",
    "id": "(unknown)",
    "count": 2
+  },
+  {
+   "name": "French",
+   "id": "fra",
+   "count": 1
   }
  ],
  "sizes": [
@@ -183,7 +337,7 @@
   {
    "name": "",
    "id": "desktop",
-   "count": 35
+   "count": 46
   },
   {
    "name": "",
@@ -210,7 +364,7 @@
   {
    "name": "github.com",
    "id": "github.com",
-   "count": 3
+   "count": 5
   }
  ],
  "github": {
