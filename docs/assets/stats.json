@@ -1,198 +1,19 @@
 {
- "generated_at": "2026-12-21T06:00:00Z",
+ "generated_at": "2026-12-21T16:00:00Z",
  "since": "2026-11-14",
- "errors": [],
- "daily": [
-  {
-   "day": "2026-11-14",
-   "count": 0
-  },
-  {
-   "day": "2026-11-15",
-   "count": 0
-  },
-  {
-   "day": "2026-11-16",
-   "count": 4
-  },
-  {
-   "day": "2026-11-17",
-   "count": 0
-  },
-  {
-   "day": "2026-11-18",
-   "count": 0
-  },
-  {
-   "day": "2026-11-19",
-   "count": 0
-  },
-  {
-   "day": "2026-11-20",
-   "count": 0
-  },
-  {
-   "day": "2026-11-21",
-   "count": 0
-  },
-  {
-   "day": "2026-11-22",
-   "count": 0
-  },
-  {
-   "day": "2026-11-23",
-   "count": 6
-  },
-  {
-   "day": "2026-11-24",
-   "count": 1
-  },
-  {
-   "day": "2026-11-25",
-   "count": 1
-  },
-  {
-   "day": "2026-11-26",
-   "count": 1
-  },
-  {
-   "day": "2026-11-27",
-   "count": 0
-  },
-  {
-   "day": "2026-11-28",
-   "count": 0
-  },
-  {
-   "day": "2026-11-29",
-   "count": 0
-  },
-  {
-   "day": "2026-11-30",
-   "count": 6
-  },
-  {
-   "day": "2026-12-01",
-   "count": 0
-  },
-  {
-   "day": "2026-12-02",
-   "count": 4
-  },
-  {
-   "day": "2026-12-03",
-   "count": 0
-  },
-  {
-   "day": "2026-12-04",
-   "count": 0
-  },
-  {
-   "day": "2026-12-05",
-   "count": 4
-  },
-  {
-   "day": "2026-12-06",
-   "count": 4
-  },
-  {
-   "day": "2026-12-07",
-   "count": 2
-  },
-  {
-   "day": "2026-12-08",
-   "count": 6
-  },
-  {
-   "day": "2026-12-09",
-   "count": 13
-  },
-  {
-   "day": "2026-12-10",
-   "count": 0
-  },
-  {
-   "day": "2026-12-11",
-   "count": 0
-  },
-  {
-   "day": "2026-12-12",
-   "count": 0
-  },
-  {
-   "day": "2026-12-13",
-   "count": 0
-  },
-  {
-   "day": "2026-12-14",
-   "count": 14
-  },
-  {
-   "day": "2026-12-15",
-   "count": 0
-  },
-  {
-   "day": "2026-12-16",
-   "count": 6
-  },
-  {
-   "day": "2026-12-17",
-   "count": 4
-  },
-  {
-   "day": "2026-12-18",
-   "count": 0
-  },
-  {
-   "day": "2026-12-19",
-   "count": 0
-  },
-  {
-   "day": "2026-12-20",
-   "count": 0
-  },
-  {
-   "day": "2026-12-21",
-   "count": 0
-  }
- ],
- "total": 76,
- "hourly": [
-  0,
-  7,
-  0,
-  0,
-  0,
-  0,
-  0,
-  6,
-  0,
-  8,
-  4,
-  4,
-  3,
-  10,
-  4,
-  0,
-  1,
-  0,
-  0,
-  20,
-  3,
-  2,
-  4,
-  0
+ "errors": [
+  "daily: HTTP Error 404: Not Found"
  ],
  "pages": [
   {
    "path": "/MATURA-INFORMATYKA",
    "title": "Matura z informatyki - algorytmy i arkusze w Pythonie",
-   "count": 23
+   "count": 24
   },
   {
    "path": "/MATURA-INFORMATYKA/algorytmy.html",
    "title": "Algorytmy z wymagań CKE | Matura z informatyki",
-   "count": 13
+   "count": 14
   },
   {
    "path": "/MATURA-INFORMATYKA/arkusze.html",
@@ -299,11 +120,12 @@
    "count": 1
   }
  ],
+ "total": 63,
  "browsers": [
   {
    "name": "Chrome",
    "id": "Chrome",
-   "count": 46
+   "count": 48
   },
   {
    "name": "Safari",
@@ -320,7 +142,7 @@
   {
    "name": "Windows",
    "id": "Windows",
-   "count": 38
+   "count": 40
   },
   {
    "name": "macOS",
@@ -347,14 +169,14 @@
   {
    "name": "Poland",
    "id": "PL",
-   "count": 76
+   "count": 78
   }
  ],
  "languages": [
   {
    "name": "Polish",
    "id": "pol",
-   "count": 49
+   "count": 51
   },
   {
    "name": "English",
@@ -386,7 +208,7 @@
   {
    "name": "",
    "id": "desktop",
-   "count": 58
+   "count": 60
   },
   {
    "name": "",
@@ -401,13 +223,13 @@
  ],
  "toprefs": [
   {
-   "name": "github.com",
-   "id": "github.com",
-   "count": 9
-  },
-  {
    "name": "github.com/wernexnrs/MATURA-INFORMATYKA",
    "id": "github.com/wernexnrs/MATURA-INFORMATYKA",
+   "count": 10
+  },
+  {
+   "name": "github.com",
+   "id": "github.com",
    "count": 9
   },
   {
