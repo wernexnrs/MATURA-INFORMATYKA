@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:00:00Z",
+ "generated_at": "2026-12-23T23:00:00Z",
  "since": "2026-11-14",
  "errors": [],
  "daily": [
@@ -162,6 +162,10 @@
   {
    "day": "2026-12-23",
    "count": 0
+  },
+  {
+   "day": "2026-12-24",
+   "count": 0
   }
  ],
  "total": 78,
@@ -279,12 +283,12 @@
   {
    "path": "/MATURA-INFORMATYKA",
    "title": "Matura z informatyki - algorytmy i arkusze w Pythonie",
-   "count": 5
+   "count": 3
   },
   {
    "path": "/MATURA-INFORMATYKA/algorytmy.html",
    "title": "Algorytmy z wymagań CKE | Matura z informatyki",
-   "count": 4
+   "count": 2
   },
   {
    "path": "/MATURA-INFORMATYKA/statystyki.html",
